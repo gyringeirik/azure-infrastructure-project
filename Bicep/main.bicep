@@ -10,6 +10,7 @@ resource demoRg 'Microsoft.Resources/resourceGroups@2024-03-01' = {
     project: 'azure-infrastructure-project'
     environment: 'lab'
     managedBy: 'Bicep'
+    purpose: 'Bicep demonstration'
   }
 }
 
